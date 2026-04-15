@@ -1,36 +1,75 @@
-# Task Copillot – Tradutor Simples Inglês/Português
+# 🌐 Real-Time Translator (Python + Tkinter)
 
-## Visão Geral
-Projeto de tradução desenvolvido com Python e Tkinter. Este programa permite traduzir textos entre inglês e português, de forma prática e simples, sem a complexidade de um tradutor completo.
+## 🚀 Descrição
 
-O objetivo principal é exercitar conceitos de GUI, integração com APIs externas e manipulação de textos.
+Aplicação desktop desenvolvida em Python que realiza tradução de texto em tempo real entre idiomas, utilizando interface gráfica com Tkinter e integração com API de tradução.
 
-## Funcionalidades
-- Tradução de texto do usuário entre inglês e português usando `googletrans`  
-- Interface gráfica construída com Tkinter  
-- Atualização automática da tradução a cada digitação  
-- Seleção de idioma de destino via combobox  
-- Área de entrada de texto e área de saída para tradução  
+---
 
-## Estrutura do Código
-- `text_input` – campo para digitar o texto a ser traduzido  
-- `text_output` – campo onde é exibida a tradução  
-- `pick_language` – combobox para selecionar o idioma de destino  
-- `translate()` – função principal que realiza a tradução  
-- `on_text_change()` – função que verifica alterações no campo de entrada e atualiza a tradução automaticamente  
+## 🧠 Problema resolvido
 
-## Observações
-- Algumas funções extras (como botão para limpar o texto e seleção automática do idioma) foram removidas, mas estão salvas no arquivo `functions_removed.txt` para referência futura.  
-- Este é um projeto de aprendizado e serve como base para evoluções futuras, como suporte a mais idiomas ou melhorias na interface.  
+Permitir tradução rápida e contínua de textos digitados pelo usuário, sem necessidade de ações manuais como botões ou envio de formulário.
 
-## Conceitos Aplicados
-- Python com Tkinter para GUI  
-- Integração com API externa (`googletrans`)  
-- Manipulação de textos e eventos de interface  
-- Programação orientada a eventos (bind de teclas para atualização automática)  
+---
 
-## Como Usar
-1. Abra o programa com Python 3.x instalado.  
-2. Digite o texto que deseja traduzir no campo superior.  
-3. Selecione o idioma de destino (English ou Portuguese).  
-4. A tradução aparecerá automaticamente no campo inferior.  
+## 🛠 Tecnologias
+
+* Python
+* Tkinter (GUI)
+* Googletrans (API de tradução)
+
+---
+
+## ⚙️ Funcionalidades
+
+* Tradução automática em tempo real
+* Interface gráfica leve e responsiva
+* Seleção de idioma de destino
+* Atualização dinâmica baseada em eventos de teclado
+
+---
+
+## 💡 Como funciona
+
+* O sistema monitora alterações no campo de texto
+* A cada alteração, aguarda 500ms
+* Realiza a tradução automaticamente
+* Atualiza o campo de saída
+
+---
+
+## ⚠️ Limitações técnicas
+
+* A biblioteca `googletrans` pode apresentar inconsistências dependendo do tamanho do texto
+* Para evitar erros, foi implementado controle de leitura do input utilizando `'end-1c'`
+* Traduções muito longas podem ter perda de precisão
+
+---
+
+## ▶️ Como executar
+
+```bash
+pip install googletrans==4.0.0-rc1
+python main.py
+```
+
+---
+
+## 🎯 Objetivo do projeto
+
+Aplicar conceitos de:
+
+* Interface gráfica com Python
+* Integração com APIs externas
+* Programação orientada a eventos
+
+---
+
+## 📈 Melhorias futuras
+
+* Suporte a múltiplos idiomas
+* Melhor tratamento de erros da API
+* Interface mais avançada
+* Cache de traduções
+
+---
